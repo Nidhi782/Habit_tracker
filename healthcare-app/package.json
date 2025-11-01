@@ -1,0 +1,22 @@
+{
+  "name": "healthcare-app",
+  "version": "1.0.0",
+  "description": "Healthcare Application with Integrated Chatbot - MERN Stack",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm start",
+    "seed": "cd backend && node seedData.js",
+    "dev": "echo 'Please run backend and frontend in separate terminals' && echo 'Terminal 1: npm run backend' && echo 'Terminal 2: npm run frontend'"
+  },
+  "keywords": [
+    "healthcare",
+    "chatbot",
+    "mern",
+    "booking",
+    "medicine-comparison"
+  ],
+  "author": "",
+  "license": "ISC"
+}
